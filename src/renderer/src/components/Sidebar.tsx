@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import type { Library, WhisperStatus } from '@shared/types'
+import logo from '../assets/logo.png'
 
 export const ALL_NOTES = 'all'
 export const UNFILED = 'unfiled'
@@ -72,7 +73,7 @@ export function Sidebar({
     <aside className="sidebar">
       <div className="sidebar__drag" />
       <div className="sidebar__brand">
-        <div className="sidebar__logo">NB</div>
+        <img className="sidebar__logo" src={logo} alt="" />
         <div className="sidebar__title">NoteBro</div>
       </div>
 

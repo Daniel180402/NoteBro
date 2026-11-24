@@ -108,13 +108,8 @@ textarea {
 .sidebar__logo {
   width: 26px;
   height: 26px;
-  border-radius: 8px;
-  background: linear-gradient(140deg, var(--accent), #8f6bff);
-  display: grid;
-  place-items: center;
-  color: #fff;
-  font-size: 13px;
-  font-weight: 700;
+  flex: none;
+  display: block;
 }
 
 .sidebar__title {
